@@ -1,4 +1,4 @@
-<img width="960" height="320" alt="Imitate Long Banner" src="https://github.com/user-attachments/assets/4e247acb-ca78-42cb-9249-a5af928c8a1c" />
+<img width="640" height="213" alt="Imitate Long Banner" src="https://github.com/user-attachments/assets/4e247acb-ca78-42cb-9249-a5af928c8a1c" />
 
 ### **Welcome to the Imitate wiki!**
 
