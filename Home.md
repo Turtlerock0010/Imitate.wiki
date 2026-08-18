@@ -1,5 +1,5 @@
 <div align="center">
-<img width="640" height="213" alt="Imitate Long Banner" src="https://github.com/user-attachments/assets/4e247acb-ca78-42cb-9249-a5af928c8a1c" />
+<img width="640" height="213" alt="Imitate Long Banner copy" src="https://github.com/user-attachments/assets/3cf9fbdd-6368-4e78-b9dc-09c20e23c8d1" />
 </div>
 <div align="center">
 <h2>Welcome to the Imitate wiki!</h2>
