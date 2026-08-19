@@ -1,6 +1,6 @@
 <div align="center">
-<img width="640" height="213" alt="Imitate Long Banner copy" src="https://github.com/user-attachments/assets/3cf9fbdd-6368-4e78-b9dc-09c20e23c8d1" />
-</div>
+<a href= "https://github.com/Turtlerock0010/Imitate"> <img width="640" height="213" alt="Imitate Long Banner copy" src="https://github.com/user-attachments/assets/3cf9fbdd-6368-4e78-b9dc-09c20e23c8d1" />
+</div> </a>
 <div align="center">
 <h2>Welcome to the Imitate wiki!</h2>
 </div>
